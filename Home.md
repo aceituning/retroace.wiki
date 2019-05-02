@@ -1,5 +1,5 @@
 ***
-![retropie_logo](https://cloud.githubusercontent.com/assets/10035308/21968193/e1670f2a-db46-11e6-8ff7-eb6d7188c9e7.png)
+![retropie_logo](https://github.com/aceituning/retroace/blob/master/assets/logo.png)
 ***
 | Latest Version  | [**4.4.12**](https://retropie.org.uk/download/)  | [Changelog](Changelogs)  |
 |:---:|:---:|:---:|
