@@ -7,7 +7,7 @@
 ## Sistemas
 
 ## Extras
-* [BGM](Background Music)
+* [BGM](BGM)
 
 ## Cambios
 * [Changelogs](changelogs)
