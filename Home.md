@@ -4,23 +4,23 @@
 | Latest Version  | [**4.4**](https://retropie.org.uk/download/)  | [Changelog](Changelogs)  |
 |:---:|:---:|:---:|
 
-## What is RetroPie?
+## ¿Que és RetroACE?
 
-RetroPie allows you to turn your Raspberry Pi or PC into a retro-gaming machine. It builds upon Raspbian, EmulationStation, RetroArch and many other projects to enable you to play your favourite Arcade, home-console, and classic PC games with the minimum set-up. For power users it also provides a large variety of configuration tools to customise the system as you want.
+RetroACE esta basado en una imagen de RetroPie, el cuál le permite convertir su Raspberry Pi o PC en una máquina de juegos retro. Se basa en Raspbian, EmulationStation, RetroArch y muchos otros proyectos para permitirte jugar tus juegos favoritos de Arcade, de consola doméstica y de PC con la configuración mínima. Para los usuarios avanzados, también ofrece una gran variedad de herramientas de configuración para personalizar el sistema como desee.
 
-RetroPie sits on top of a full OS, you can install it on an existing Raspbian, or start with the RetroPie SD image and add additional software later. It's up to you. 
+RetroPie se asienta sobre un sistema operativo completo, puede instalarlo en un Raspbian existente o comenzar con la imagen SD de RetroPie y agregar software adicional más adelante. Tu decides.
 
-## What is an Emulator?
+## ¿Qué es un emulador?
 
-An emulator is software that makes a computer behave like another computer, or in the case of RetroPie a computer that behaves like a video game console such as the Super Nintendo. The RetroPie SD image comes pre-installed with many different emulators. Additional emulators may be installed from within RetroPie.
+
+Un emulador es un software que hace que una computadora se comporte como otra computadora, o en el caso de RetroPie, una computadora que se comporta como una consola de videojuegos como la Super Nintendo. La imagen RetroPie SD viene preinstalada con muchos emuladores diferentes. Se pueden instalar emuladores adicionales desde RetroPie.
 
 ![blue_console_shadow](https://cloud.githubusercontent.com/assets/10035308/22178094/cf801644-dfe2-11e6-8327-71a61d540d2f.png)
 
-## What are ROMs?
+## ¿Qué es una ROMs?
 
-ROMs are digital versions of game cartridges. Loading up a ROM in an emulator is the equivalent of putting a cartridge in a game console. 
+Las ROMs son versiones digitales de cartuchos de juegos. Cargar una ROM en un emulador es el equivalente a colocar un cartucho en una consola de juegos.
 
-ROMs are copyrighted content and as such are not included with RetroPie.
 
 ![blue_cartridge_shadow](https://cloud.githubusercontent.com/assets/10035308/22178090/cf5cad76-dfe2-11e6-8c63-ec48cc4755f6.png)
 
