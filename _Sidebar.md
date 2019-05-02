@@ -1,8 +1,13 @@
 
 # [Wiki Home Page](https://github.com/aceituning/retroace/wiki)
 
-## [Getting Started](First-Installation)
+## Configuraciones
 * [WiFi](Wifi)
+
+## Sistemas
+
+## Extras
+* [BGM](Background Music)
 
 ## Cambios
 * [Changelogs](changelogs)
