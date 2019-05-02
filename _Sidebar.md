@@ -3,4 +3,6 @@
 
 ## [Getting Started](First-Installation)
 * [WiFi](Wifi)
+
+## Cambios
 * [Changelogs](changelogs)
