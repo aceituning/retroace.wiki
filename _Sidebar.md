@@ -5,6 +5,7 @@
 * [WiFi](Wifi)
 
 ## Sistemas
+* [Amiga](Amiga)
 
 ## Extras
 * [BGM](BGM)
