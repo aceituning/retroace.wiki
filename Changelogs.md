@@ -2,9 +2,10 @@
 
 Esta página es una lista de todos los registros de cambios para cada versión de RetroPie.
 
-Solucionado problema con player 2 en "arcade". Eliminados config de carpeta roms/arcade/mame2003
+
 
 ### 2.00 (02 May 2019)
+* Solucionado problema con player 2 en "arcade". Eliminados config de carpeta roms/arcade/mame2003
 * Pasada a tarjeta de 256 GB
 * Corregido problema pantalla negro emulador Genesis Plus GX
 * Nuevo ROMSET para Game&Watch
