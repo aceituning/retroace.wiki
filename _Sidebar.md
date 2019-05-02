@@ -6,4 +6,4 @@
 * [**First Installation**](First-Installation)
 * [WiFi](Wifi)
 
-# [Changelog](Changelog)
+* [Changelog](changelog)
