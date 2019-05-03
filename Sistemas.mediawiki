@@ -1,7 +1,7 @@
 {| class="wikitable"
 ! style="text-align: center; background-color:#fffe65;" | SISTEMA
 ! style="text-align: center; background-color:#fffe65;" | Nº Juegos
-! style="text-align: center; background-color:#fffe65;" | Controlador
+! style="text-align: center; background-color:#fffe65;" | Controlador/Notas
 |-
 | Amiga
 | style="text-align: center;" | 632
