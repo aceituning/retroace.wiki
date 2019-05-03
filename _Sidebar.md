@@ -71,6 +71,11 @@
 * [Background Music](BGM)
 * [Ports](Ports)
 * [Hacks](Hacks)
+
+## Controladores
+* [XBox 360 Controller](xbox360-controller)
+* [PS4 Controller](ps4-controller)
+* [Mayflash Arcade Stick](mayflash-arcade)
 ## Solucion Problemas
 * [Problemas Comunes](problemas-comunes) 
 * [Changelogs](changelogs)
