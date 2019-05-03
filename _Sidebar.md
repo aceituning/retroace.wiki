@@ -4,6 +4,7 @@
 ## Configuraciones
 * [Instalación Limpia](Instalación)
 * [WiFi](Wifi)
+* [Temas](Temas)
 
 ## [Sistemas](Sistemas)
 * [Amiga](Amiga)
@@ -64,11 +65,12 @@
 * [Wonderswan Color](Wonderswan-Color)
 * [Sharp X6800](Sharp-X6800)
 * [ZX Spectrum](ZX-Spectrum)
-
+* [Colecciones](colecciones)
 
 ## Extras
 * [Background Music](BGM)
 * [Ports](Ports)
 * [Hacks](Hacks)
-## Cambios
+## Solucion Problemas
+* [Problemas Comunes] (problemas-comunes) 
 * [Changelogs](changelogs)
