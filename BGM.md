@@ -65,7 +65,7 @@ overlay_x_offset = '0'
 
 overlay_y_offset = '0'
 
-Añadir nuevos emuladores en los que silenciar BGM:
+* Añadir nuevos emuladores en los que silenciar BGM:
 Se debe ir a la línea
 ```shell
 emulatornames = 
