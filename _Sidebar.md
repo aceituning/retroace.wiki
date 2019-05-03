@@ -45,6 +45,14 @@
 * [MSDOS/PC](msdos-pc)
 * [PCEngine](PCEngine)
 * [PSP](psp)
+* [PSP Minis](PSP-Minis)
+* [PSX](PSX)
+* [ScummVM](ScummVM)
+* [Sega 32X](Sega32X)
+* [Sega CD](SegaCD)
+* [SG-1000](SG1000)
+* [SNES](SNES)
+* [Super Famicom](Super-Famicom)
 
 
 ## Extras
