@@ -1,4 +1,4 @@
-RetroACE contiene mams de 20.000 juegos de diferentes sistemas.
+RetroACE contiene más de 20.000 juegos de diferentes sistemas.
 
 En la siguiente tabla se detallan los sistemas y el número de videojuegos que contiene cada uno.
 
