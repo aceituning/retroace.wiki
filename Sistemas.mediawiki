@@ -339,4 +339,4 @@ En la siguiente tabla se detallan los sistemas y el número de videojuegos que c
 | style="text-align: center;" | 
 |}
 
-+ NOTA: Debido al número elevado de ROMS no se han podido verificar todos, por lo que en sucesivas versiones se iran eliminando/añadiendo ROMS
+NOTA: Debido al número elevado de ROMS no se han podido verificar todos, por lo que en sucesivas versiones se iran eliminando/añadiendo ROMS
