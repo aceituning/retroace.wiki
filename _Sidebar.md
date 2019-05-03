@@ -5,7 +5,7 @@
 * [Instalación Limpia](Instalación)
 * [WiFi](Wifi)
 
-## [Sistemas] Sistemas
+## [Sistemas](Sistemas)
 * [Amiga](Amiga)
 
 ## Extras
