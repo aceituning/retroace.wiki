@@ -53,6 +53,17 @@
 * [SG-1000](SG1000)
 * [SNES](SNES)
 * [Super Famicom](Super-Famicom)
+* [SuperGrafx](SuperGrafx)
+* [TI-99](TI-99)
+* [TurboGrafx 16](TurboGrafx-16)
+* [TurboGrafx CD](TurboGrafx-CD)
+* [Vectrex](Vectrex)
+* [Philips Videopac](Philips-Videopac)
+* [Virtual Boy](Virtual-Boy)
+* [Wonderswan](Wonderswan)
+* [Wonderswan Color](Wonderswan-Color)
+* [Sharp X6800](Sharp-X6800)
+* [ZX Spectrum](ZX-Spectrum)
 
 
 ## Extras
