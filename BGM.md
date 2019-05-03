@@ -24,46 +24,38 @@ su pi -c 'python ~/BGM.py &'
 ```
 
 ## Configuración
-Estas son las configuraciones que se pueden realizar una vez instalado el script:  
-###CONFIG SECTION###
+Estas son las configuraciones más habituales que se pueden realizar una vez instalado el script dentro del fichero BGM.py: 
 
+* Retrasar la entrada música al arrancar Emulationstation
+```shell
 startdelay = 0 # Value (in seconds) to delay audio start. If you have a splash screen with audio and the script is playing music over the top of it, increase this value to delay the script from starting.
+```
 
+* Cambiar directorio
+```shell
 musicdir = '~/BGM'
-
+```
+* Aumentar volumen
+```shell
 maxvolume = 0.75
-
-volumefadespeed = 0.02
-
-restart = True # If true, this will cause the script to fade the music out and -stop- the song rather than pause it.
-
+```
+* Es posible configurar una canción para que se reproduzca siempre al arrancar
+```shell
 startsong = "" # if this is not blank, this is the EXACT, CaSeSeNsAtIvE filename of the song you always want to play first on boot.
-
-
+```
+* Habilitar/deshabilitar Overlay
+```shell
 ###Overlay Config###
 overlay_enable = True # Enable or disable the overlay
-
-overlay_fade_out = True # Change to "False" to have the overlay remain on the screen until an emulator/application is launched
-
+```
+* Duración de overlay visible
+```shell
 overlay_fade_out_time = 5 # Hide the overlay after X seconds
-
-overlay_pngview_location = '/usr/local/bin/pngview'
-
-overlay_background_color = 'black'
-
-overlay_text_color = 'white'
-
-overlay_text_font = 'FreeSans'
-
-overlay_tmp_file = '/dev/shm/song_title.png
-
+```
+* Redondear esquinas de overlay
+```shell
 overlay_rounded_corners = False #Set to "True" round the corners of the overlay
-
-overlay_size = '600x32'
-
-overlay_x_offset = '0'
-
-overlay_y_offset = '0'
+```
 
 * Añadir nuevos emuladores en los que silenciar BGM:
 Se debe ir a la línea
@@ -72,3 +64,8 @@ emulatornames =
 ["retroarch","ags","uae4all2","uae4arm","capricerpi","linapple","hatari","stella","atari800","xroar","vice","daphne.bin","reicast","pifba","osmose","gpsp","jzintv","basiliskll","mame","advmame","dgen","openmsx","mupen64plus","gngeo","dosbox","ppsspp","simcoupe","scummvm","lr-scummvm","snes9x","pisnes","frotz","fbzx","fuse","gemrb","cgenesis","zdoom","eduke32","lincity","love","kodi","alephone","micropolis","openbor","openttd","opentyrian","cannonball","tyrquake","ioquake3","lr-tyrquake","lr-prboom","residualvm","xrick","sdlpop","uqm","stratagus","wolf4sdl","solarus","drastic","ports","smw","quake","doom","wolf3d","wolf4sdl-sw-v14","coolcv","lr-blueMSX","lr-freeintv","amiberry","pcsx-rearmed"]
 ```
 Dentro de ella añadir el emulador que corresponda.
+
+## Observaciones
+Existen otras configuraciones menos habituales en la página del autor.  Agradecimientos a su creador madmodder123.
+
+HILO en foro oficial: https://retropie.org.uk/forum/topic/16458/modified-background-music-script-with-added-overlays
