@@ -5,11 +5,11 @@
 * [Instalación Limpia](Instalación)
 * [WiFi](Wifi)
 
-## Sistemas
+## [Sistemas] Sistemas
 * [Amiga](Amiga)
 
 ## Extras
-* [BGM](BGM)
+* [Background Music](BGM)
 
 ## Cambios
 * [Changelogs](changelogs)
