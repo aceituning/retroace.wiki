@@ -72,5 +72,5 @@
 * [Ports](Ports)
 * [Hacks](Hacks)
 ## Solucion Problemas
-* [Problemas Comunes] (problemas-comunes) 
+* [Problemas Comunes](problemas-comunes) 
 * [Changelogs](changelogs)
