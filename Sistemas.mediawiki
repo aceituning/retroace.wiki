@@ -1,0 +1,269 @@
+{| class="wikitable"
+! style="text-align: center; background-color:#fffe65;" | SISTEMA
+! style="text-align: center; background-color:#fffe65;" | Nº Juegos
+! style="text-align: center; background-color:#fffe65;" | Controlador
+|-
+| Amiga
+| style="text-align: center;" | 632
+| style="text-align: center;" | 
+|-
+| Amiga CD32
+| style="text-align: center;" | 25
+| style="text-align: center;" | 
+|-
+| Amstrad CPC
+| style="text-align: center;" | 3264
+| style="text-align: center;" | 
+|-
+| Apple II
+| style="text-align: center;" | 89
+| style="text-align: center;" | 
+|-
+| Arcade (Best Of)
+| style="text-align: center;" | 17
+| style="text-align: center;" | Mando
+|-
+| Atari 2600
+| style="text-align: center;" | 648
+| style="text-align: center;" | 
+|-
+| Atari 5200
+| style="text-align: center;" | 104
+| style="text-align: center;" | 
+|-
+| Atari 7800
+| style="text-align: center;" | 58
+| style="text-align: center;" | 
+|-
+| Atari Lynx
+| style="text-align: center;" | 84
+| style="text-align: center;" | 
+|-
+| Atari ST
+| style="text-align: center;" | 275
+| style="text-align: center;" | 
+|-
+| Commodore 64
+| style="text-align: center;" | 3219
+| style="text-align: center;" | 
+|-
+| Colecovision
+| style="text-align: center;" | 131
+| style="text-align: center;" | 
+|-
+| Daphne
+| style="text-align: center;" | 16
+| style="text-align: center;" | 
+|-
+| Dreamcast
+| style="text-align: center;" | 15
+| style="text-align: center;" | 
+|-
+| FBA
+| style="text-align: center;" | 1364
+| style="text-align: center;" | 
+|-
+| Famicom DiskSystem
+| style="text-align: center;" | 134
+| style="text-align: center;" | 
+|-
+| Famicom
+| style="text-align: center;" | 386
+| style="text-align: center;" | 
+|-
+| Game & Watch
+| style="text-align: center;" | 55
+| style="text-align: center;" | 
+|-
+| Sega Game Gear
+| style="text-align: center;" | 259
+| style="text-align: center;" | 
+|-
+| Sega Game Gear HACKS
+| style="text-align: center;" | 4
+| style="text-align: center;" | 
+|-
+| Nintendo Game Boy
+| style="text-align: center;" | 535
+| style="text-align: center;" | 
+|-
+| Nintendo Game Boy HACKS
+| style="text-align: center;" | 19
+| style="text-align: center;" | 
+|-
+| Nintendo Game Boy Advance
+| style="text-align: center;" | 1129
+| style="text-align: center;" | 
+|-
+| Nintendo Game Boy advance HACKS
+| style="text-align: center;" | 26
+| style="text-align: center;" | 
+|-
+| Nintendo Game Boy Color
+| style="text-align: center;" | 535
+| style="text-align: center;" | 
+|-
+| Mattel Intellivision
+| style="text-align: center;" | 142
+| style="text-align: center;" | 
+|-
+| MAME
+| style="text-align: center;" | 2595
+| style="text-align: center;" | 
+|-
+| Sega Master System
+| style="text-align: center;" | 280
+| style="text-align: center;" | 
+|-
+| Sega Megadrive
+| style="text-align: center;" | 784
+| style="text-align: center;" | Mando
+|-
+| Sega Megadrive JAPAN
+| style="text-align: center;" | 235
+| style="text-align: center;" | 
+|-
+| Sega Megadrive HACKS
+| style="text-align: center;" | 193
+| style="text-align: center;" | 
+|-
+| MSX
+| style="text-align: center;" | 564
+| style="text-align: center;" | 
+|-
+| MSX2
+| style="text-align: center;" | 84
+| style="text-align: center;" | 
+|-
+| Nintendo 64
+| style="text-align: center;" | 301
+| style="text-align: center;" | 
+|-
+| Nintendo DS
+| style="text-align: center;" | 80
+| style="text-align: center;" | 
+|-
+| NEOGEO
+| style="text-align: center;" | 141
+| style="text-align: center;" | 
+|-
+| Nintendo NES
+| style="text-align: center;" | 782
+| style="text-align: center;" | 
+|-
+| Nintendo NES HACKS
+| style="text-align: center;" | 6
+| style="text-align: center;" | 
+|-
+| Neogeo Pocket
+| style="text-align: center;" | 9
+| style="text-align: center;" | 
+|-
+| Neogeo Pocket Color
+| style="text-align: center;" | 40
+| style="text-align: center;" | 
+|-
+| Openbor
+| style="text-align: center;" | 28
+| style="text-align: center;" | 
+|-
+| MSDOS
+| style="text-align: center;" | 214
+| style="text-align: center;" | 
+|-
+| PCEngine
+| style="text-align: center;" | 271
+| style="text-align: center;" | 
+|-
+| Ports
+| style="text-align: center;" | 25
+| style="text-align: center;" | 
+|-
+| Sony PSP
+| style="text-align: center;" | 10
+| style="text-align: center;" | 
+|-
+| Sony PSP Minis
+| style="text-align: center;" | 198
+| style="text-align: center;" | 
+|-
+| Sony PSX
+| style="text-align: center;" | 134
+| style="text-align: center;" | 
+|-
+| ScummVM
+| style="text-align: center;" | 14
+| style="text-align: center;" | 
+|-
+| Sega Genesis 32X
+| style="text-align: center;" | 32
+| style="text-align: center;" | 
+|-
+| Sega CD
+| style="text-align: center;" | 25
+| style="text-align: center;" | 
+|-
+| Sega SG-1000
+| style="text-align: center;" | 68
+| style="text-align: center;" | 
+|-
+| Nintendo SNES
+| style="text-align: center;" | 792
+| style="text-align: center;" | 
+|-
+| Nintendo SNES HACKS
+| style="text-align: center;" | 37
+| style="text-align: center;" | 
+|-
+| Nintendo Super Famicom
+| style="text-align: center;" | 486
+| style="text-align: center;" | 
+|-
+| SuperGrafx
+| style="text-align: center;" | 5
+| style="text-align: center;" | 
+|-
+| Texas Instruments TI-99
+| style="text-align: center;" | 93
+| style="text-align: center;" | 
+|-
+| TurboGrafx 16
+| style="text-align: center;" | 94
+| style="text-align: center;" | 
+|-
+| TurboGrafx CD
+| style="text-align: center;" | 40
+| style="text-align: center;" | 
+|-
+| Vectrex
+| style="text-align: center;" | 23
+| style="text-align: center;" | 
+|-
+| Philips Videopac
+| style="text-align: center;" | 83
+| style="text-align: center;" | 
+|-
+| Nintendo Virtual Boy
+| style="text-align: center;" | 24
+| style="text-align: center;" | 
+|-
+| Wonderswan
+| style="text-align: center;" | 107
+| style="text-align: center;" | 
+|-
+| Wonderswan Color
+| style="text-align: center;" | 78
+| style="text-align: center;" | 
+|-
+| Sharp X6800
+| style="text-align: center;" | 91
+| style="text-align: center;" | 
+|-
+| Sinclair ZX Spectrum
+| style="text-align: center;" | 536
+| style="text-align: center;" | 
+|-
+| style="font-weight:bold; background-color:#fffe65;" | TOTAL:
+| style="text-align: center; font-weight:bold; background-color:#fffe65;" | 22767
+| style="text-align: center;" | 
+|}
