@@ -72,6 +72,7 @@
 * [Background Music](BGM)
 * [Ports](Ports)
 * [Hacks](Hacks)
+* [Bezels](bezels)
 
 ## Controladores
 * [XBox 360 Controller](xbox360-controller)
