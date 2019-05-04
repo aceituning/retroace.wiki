@@ -1,22 +1,50 @@
-## Install Emulationstation Themes
+RetroACE utiliza por defecto 3 temas intercambiables. Aunque desde Retropie podrás añadir el tema que más te guste.
 
-Alternate themes can be easily installed with the RetroPie Theme Installer.
+## Temas por defecto
+#### ARTPIE
+![](https://i.ytimg.com/vi/dy218uy6f4o/maxresdefault.jpg)
+Hilo Oficial: No existe hilo oficial al ser un mod del tema SuperSweet.
+Recomendaciones:
+* VRAM: 100
+#### CHICUELO
+![](https://i.pinimg.com/originals/7e/80/f3/7e80f3c74b8257301f9a035a6ce59ffe.jpg)
+Hilo Oficial: https://retropie.org.uk/forum/topic/15830/chicuelo-theme
+
+Recomendaciones:
+* UI SETTINGS > CAROUSEL TRANSITIONS: NONE
+* UI SETTINGS > TRANSITION STYLE: INSTANT
+* UI SETTINGS > ON-SCREEN HELP: OFF
+
+#### COMICBOOK
+![](https://retropie.org.uk/forum/assets/uploads/files/1495257812987-nes.png)
+
+Hilo Oficial: https://retropie.org.uk/forum/topic/9211/new-comic-book-theme
+
+Recomendaciones:
+* VRAM: 100
+
+
+## Instalar temas Emulationstation
+
+Cambiar el tema de Emulationstation es muy facil con Retropie. Solo es necesario ir a:
 
 RetroPie Setup Script >> Configuration / Tools >> esthemes
 
-Access the ui settings from the start menu in emulationstation
+Una vez instalado, se puede cambiar en la interfaz gráfica de emulationstation
 
 ![emumenu](https://cloud.githubusercontent.com/assets/10035308/10356602/0b45279e-6d36-11e5-94be-2f6e56611f77.png)
 
-change to your new theme (you may need to press f4 or quit to refresh emulationstation in order for the theme to load)
+cambiar a un nuevo tema:
 
 ![emutheme](https://cloud.githubusercontent.com/assets/10035308/10356601/0b44d06e-6d36-11e5-89f6-e471ffafa54e.png)
 
-## Theme Gallery
+## Galería de TEmas
 
-Access theme gallery in the esthemes menu
+Acceder a la galería de temas:
 
 ![theme gallery](https://cloud.githubusercontent.com/assets/17664918/14839524/2d768814-0bc7-11e6-9c22-b9ea2bb6b36e.png)
+
+Estos son los temas disponibles:
 
 |             System            |                                                          System View                                                         |                                                             Gamelist View                                                             | Video Support |
 |:-----------------------------:|:----------------------------------------------------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------------------------------------------------------:|:-------------:|
