@@ -5,40 +5,48 @@
 ***
 _OpenBOR is the open source continuation of Beats of Rage - a 2D sidescrolling beat em up game engine._
 ***
-### Emulator: [OpenBOR](https://github.com/rofl0r/openbor.git)
+| Emulator | Rom Folder | Extension | BIOS |  Controller Config |
+| :---: | :---: | :---: | :---: | :---: |
+| Openbor-6xxx | Openbor  | .pak | none | /opt/retropie/configs/openbor/ |
 
-### ROMS:
+## ROMS:
 
-Accepted extensions: **.pak**
+Extensiones aceptadas : **.pak**
 
-Place your OpenBOR games in 
+Colocar las roms de openbor en:
 ```
-/home/pi/RetroPie/roms/ports/openbor
+/home/pi/RetroPie/roms/openbor
+```
+## Instalación de la versión beta Openbor-6xxx
+La versión que se utiliza en RetroACE es la versión beta de Openbor. Para la instalación de esta versión debemos realizar los siguientes pasos:
+1. Desde terminal (putty) lanzar el siguiente comando: 
+```shell 
+get http://raw.githubusercontent.com/crcerror/OpenBOR-63xx-RetroPie-openbeta/master/scriptmodules/openbor-6xxx.sh -O- | tr -d '\r' > /home/pi/RetroPie-Setup/scriptmodules/ports/openbor-6xxx.sh
+```
+2. Ejecutar el menu de Retropie Setup desde Emulationstation
+3. Debemos ir a paquetes experimentales e instalar el paquete Openbor-6xxx (posición alrededor de +300)
+4. Reiniciar.
+
+Una vez realizados estos pasos, tendremos Openbor instalado. Ahora debemos añadir el emulador al listado de sistemas que muestra EmulationStation y crear el fichero de ejecución de runcommand para que reconozca tanto el emulador como el directorio de ROMS
+
+## Añadir Openbor como un emulador en la raiz de EmulationStation.
+1. Se debe editar el fichero: **/opt/retropie/configs/all/emulationstation/es_systems.cfg**
+2. Incluir el siguiente código:
+```shell   
+    <name>openbor</name>
+    <fullname>OpenBOR</fullname>
+    <path>/home/pi/RetroPie/roms/ports/openbor</path>
+    <extension>.bor .BOR</extension>
+    <command>/opt/retropie/supplementary/runcommand/runcommand.sh 0 _PORT_ openbor %ROM%</command>
+    <platform>pc</platform>
+    <theme>openbor</theme> 
 ```
 
-Then you need to run
-```
-/opt/retropie/ports/openbor/extract.sh
-```
-
-Your games are extracted and ready to be played. Your originals are stored safely in `/home/pi/RetroPie/roms/ports/openbor/original` but they won't be needed anymore. Everything within it can be deleted.
-
-Alternative to the current extracting script (because the way above fails on FAT32 devices!) use [this extraction script from RetroPie forum.](https://retropie.org.uk/forum/topic/18565/tutorial-openbor-the-complete-guide/57)
-1. There you place your paks to `/home/pi/RetroPie/roms/ports/openbor/pak`
-2. just run the script. The script extracts all pak-files (even with mixed characters) to openbor directory
-3. Extracted data will be stored to `/home/pi/RetroPie/roms/ports/openbor/gamename.bor/data`
-4. The script backups the old PAK files automatically `gamename.pak` will be `gamename.pak.original`
-
-For Windows users, just search for `Openbor Makepak & Extractor` and download the toolset.
-
-See more info from the OpenBOR Community [HERE](http://www.chronocrash.com/forum/index.php)
-
-### Controls:
-
-You need a keyboard to navigate the menus or you can setup the system with preconfigurated control settings. Therefore read more in the hints: [OpenBOR - the complete guide](https://retropie.org.uk/forum/topic/18565)
+## Controles:
+Cuando se iniciar por primera vez una de las ROMS, se requiere teclado. Una vez dentro del ROM, se puede configurar los diferentes controladores.
 
 
-### Hints:
+## Ayuda:
 
 * [How to create OpenBOR system in ES](https://retropie.org.uk/forum/topic/13784)
 * [OpenBOR - the complete guide](https://retropie.org.uk/forum/topic/18565)
