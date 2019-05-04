@@ -27,7 +27,7 @@ get http://raw.githubusercontent.com/crcerror/OpenBOR-63xx-RetroPie-openbeta/mas
 3. Debemos ir a paquetes experimentales e instalar el paquete Openbor-6xxx (posición alrededor de +300)
 4. Reiniciar.
 
-Una vez realizados estos pasos, tendremos Openbor instalado. Ahora debemos añadir el emulador al listado de sistemas que muestra EmulationStation y crear el fichero de ejecución de runcommand para que reconozca tanto el emulador como el directorio de ROMS
+Una vez realizados estos pasos, tendremos Openbor instalado. Ahora debemos añadir el emulador al listado de sistemas que muestra EmulationStation y crear el fichero de ejecución de runcommand para que reconozca tanto el emulador como el directorio de ROMS. También es necesario añadir el emulador al fichero de configuración de BGM para que pare la música al acceder (Ver apartado Extras->BGM)
 
 ## Añadir Openbor como un emulador en la raiz de EmulationStation.
 1. Se debe editar el fichero: **/opt/retropie/configs/all/emulationstation/es_systems.cfg**
@@ -45,6 +45,8 @@ Una vez realizados estos pasos, tendremos Openbor instalado. Ahora debemos añad
 ## Controles:
 Cuando se iniciar por primera vez una de las ROMS, se requiere teclado. Una vez dentro del ROM, se puede configurar los diferentes controladores.
 
+El convenio establecido para usar mando en juegos Openbor, dentro de Retropie, es el siguiente:
+![](https://up.picr.de/33500666xo.png)
 
 ## Ayuda:
 
