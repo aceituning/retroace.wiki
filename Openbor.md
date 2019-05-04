@@ -41,6 +41,12 @@ Una vez realizados estos pasos, tendremos Openbor instalado. Ahora debemos añad
     <platform>pc</platform>
     <theme>openbor</theme> 
 ```
+## Modificar el emulator.cfg para Openbor-6xxx
+Abrir el fichero /opt/retropie/configs/openbor/emulators.cfg y modificarlo para que quede de la siguiente forma:
+```shell 
+openbor-6xxx = "pushd /opt/retropie/ports/openbor-6xxx; /opt/retropie/ports/openbor-6xxx/OpenBOR %ROM%; popd"
+default = "openbor-6xxx"
+```
 
 ## Controles:
 Cuando se iniciar por primera vez una de las ROMS, se requiere teclado. Una vez dentro del ROM, se puede configurar los diferentes controladores.
@@ -48,7 +54,17 @@ Cuando se iniciar por primera vez una de las ROMS, se requiere teclado. Una vez 
 El convenio establecido para usar mando en juegos Openbor, dentro de Retropie, es el siguiente:
 ![](https://up.picr.de/33500666xo.png)
 
+## Configurar mando para todas las ROMS sin necesidad de teclado
+1. Deberemos ir por primera vez a una ROM con el teclado conectado. En el configuraremos el mando. Una vez fuera, se generará un fichero .cfg con el nombre de la ROM. La ruta por defecto es /opt/retropie/configs/ports/openbor/Saves/ (Si fuera necesario, deberemos modificar la línea de código del siguiente punto con la ruta que tengamos). Renombraremos ese fichero a master.cfg.
+
+2.Editar, o si no existe crear, el fichero **/opt/retropie/configs/all/runcommand-onstart.sh**
+Añadir el siguiente código:
+```shell 
+[[ $2 == openbor-6xxx ]] && filename=$(basename "$3") && cp "/opt/retropie/configs/ports/openbor/Saves/master.cfg" "/opt/retropie/configs/ports/openbor/Saves/${filename%.*}.cfg"
+```
+
 ## Ayuda:
 
 * [How to create OpenBOR system in ES](https://retropie.org.uk/forum/topic/13784)
 * [OpenBOR - the complete guide](https://retropie.org.uk/forum/topic/18565)
+* [Openbor 6xxx OpenBeta](https://retropie.org.uk/forum/topic/19326)
