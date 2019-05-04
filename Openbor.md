@@ -57,7 +57,7 @@ El convenio establecido para usar mando en juegos Openbor, dentro de Retropie, e
 ## Configurar mando para todas las ROMS sin necesidad de teclado
 1. Deberemos ir por primera vez a una ROM con el teclado conectado. En el configuraremos el mando. Una vez fuera, se generará un fichero .cfg con el nombre de la ROM. La ruta por defecto es /opt/retropie/configs/ports/openbor/Saves/ (Si fuera necesario, deberemos modificar la línea de código del siguiente punto con la ruta que tengamos). Renombraremos ese fichero a master.cfg.
 
-2.Editar, o si no existe crear, el fichero **/opt/retropie/configs/all/runcommand-onstart.sh**
+2. Editar, o si no existe crear, el fichero **/opt/retropie/configs/all/runcommand-onstart.sh**
 Añadir el siguiente código:
 ```shell 
 [[ $2 == openbor-6xxx ]] && filename=$(basename "$3") && cp "/opt/retropie/configs/ports/openbor/Saves/master.cfg" "/opt/retropie/configs/ports/openbor/Saves/${filename%.*}.cfg"
