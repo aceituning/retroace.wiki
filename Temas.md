@@ -4,6 +4,7 @@ RetroACE utiliza por defecto 3 temas intercambiables. Aunque desde Retropie podr
 #### ARTPIE
 ![](https://i.ytimg.com/vi/dy218uy6f4o/maxresdefault.jpg)
 Hilo Oficial: No existe hilo oficial al ser un mod del tema SuperSweet.
+
 Recomendaciones:
 * VRAM: 100
 #### CHICUELO
