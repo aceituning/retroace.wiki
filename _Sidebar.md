@@ -68,6 +68,7 @@
 * [Colecciones](colecciones)
 
 ## Extras
+* [Attract Mode](attract)
 * [Background Music](BGM)
 * [Ports](Ports)
 * [Hacks](Hacks)
