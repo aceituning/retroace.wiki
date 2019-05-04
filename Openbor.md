@@ -35,8 +35,8 @@ Una vez realizados estos pasos, tendremos Openbor instalado. Ahora debemos añad
 ```shell   
     <name>openbor</name>
     <fullname>OpenBOR</fullname>
-    <path>/home/pi/RetroPie/roms/ports/openbor</path>
-    <extension>.bor .BOR</extension>
+    <path>/home/pi/RetroPie/roms/openbor</path>
+    <extension>.bor .BOR .pak</extension>
     <command>/opt/retropie/supplementary/runcommand/runcommand.sh 0 _PORT_ openbor %ROM%</command>
     <platform>pc</platform>
     <theme>openbor</theme> 
