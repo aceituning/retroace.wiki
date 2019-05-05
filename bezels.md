@@ -1,4 +1,6 @@
 # Bezel Project
+**IMPORTANTE** Las configuraciones respecto a Bezels y el tamaño/resolución de la pantalla se encuentran dentro de la ruta: **/opt/retropie/configs/all/retroarch/config/**
+
 ![](https://pbs.twimg.com/media/DvwcS8GWwAAACBt.jpg)
 
 This utility will provide a downloader for Retroarch system bezel packs to be used for various systems within RetroPie.
