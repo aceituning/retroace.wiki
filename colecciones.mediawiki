@@ -1,0 +1,133 @@
+RetroACE contiene 64 colecciones visibles en Emulationstation
+
+{| class="wikitable"
+! Colecciones
+|-
+| Alien
+|-
+| Atari Classics
+|-
+| Batman
+|-
+| Bomberman
+|-
+| Beat 'Em Up
+|-
+| Bubble Boble
+|-
+| Capcom Classics
+|-
+| Castlevania
+|-
+| Coolspot
+|-
+| CPS 1
+|-
+| CPS 2
+|-
+| CPS 3
+|-
+| Crash Bandicoot
+|-
+| Data East Classics
+|-
+| Disney
+|-
+| Donkey Kong
+|-
+| Doom
+|-
+| Double Dragon
+|-
+| Earthworm Jim
+|-
+| Fatal Fury
+|-
+| Final Fantasy
+|-
+| Ghouls'n Ghosts
+|-
+| Ikari Warriors
+|-
+| Indiana Jones
+|-
+| IREM Classics
+|-
+| The King Of Fighter
+|-
+| Konami Classics
+|-
+| LEGO
+|-
+| Super Mario
+|-
+| MARVEL
+|-
+| MegaMan
+|-
+| Metal Slug
+|-
+| Metroid
+|-
+| Midway Classics
+|-
+| Mortal Kombat
+|-
+| Namco Classics
+|-
+| NES Classsics
+|-
+| Old School Arcade
+|-
+| PAC-MAN
+|-
+| Pitfall
+|-
+| Pokemon
+|-
+| Prince Of Persia
+|-
+| Rambo
+|-
+| Resident Evil
+|-
+| Robocop
+|-
+| Shmups
+|-
+| The Simpsons
+|-
+| SNES Classics
+|-
+| SNK Classics
+|-
+| Sonic
+|-
+| Space Invaders
+|-
+| Spiderman
+|-
+| Sports
+|-
+| Star Wars
+|-
+| Steam
+|-
+| Street Fighter
+|-
+| TAITO Classics
+|-
+| The Terminator
+|-
+| Tortugas Ninja
+|-
+| Tomb Raider
+|-
+| Williams Classics
+|-
+| Worms
+|-
+| Wrestling
+|-
+| Zelda
+|}
