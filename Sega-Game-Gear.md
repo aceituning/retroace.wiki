@@ -9,7 +9,7 @@ _The Sega Game Gear was an 8 bit handheld gaming console released in 1990_
 | :---: | :---: | :---: | :---: | :---: |
 | [lr-genesis-plus-gx](https://github.com/libretro/Genesis-Plus-GX) | gamegear  | .7z .bin .gg .sms .zip | bios.gg (optional)| /opt/retropie/configs/gamegear/retroarch.cfg |
 
-## Emulators: [Osmose](https://github.com/RetroPie/osmose-rpi), [lr-genesis-plus-gx](https://github.com/libretro/Genesis-Plus-GX)
+## Emulators: [lr-genesis-plus-gx](https://github.com/libretro/Genesis-Plus-GX)
 The Osmose is tedious to configure controllers with. The lr-genesis-plus-gx will be the most convenient choice as it utilises RetroArch configurations.
 ## ROMS
 Acceptable File Extensions: **.7z .bin .gg .sms .zip**
