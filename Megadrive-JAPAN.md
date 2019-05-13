@@ -5,6 +5,8 @@
 _This console, known as the Mega Drive everywhere except in the USA where it was renamed Genesis, was released by Sega in 1988_
 ***
 
+### Versión Japonesa de SNES con todas las ROMS propias
+
 | Emulator | Rom Folder | Extension | BIOS |  Controller Config |
 | :---: | :---: | :---: | :---: | :---: |
 | [lr-genesis-plus-gx](https://github.com/libretro/Genesis-Plus-GX) | megadrive  | .7z .bin .gen .md .sg .smd .zip | bios_MD.bin (optional)| /opt/retropie/configs/megadrive/retroarch.cfg |
