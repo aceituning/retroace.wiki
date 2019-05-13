@@ -1,4 +1,3 @@
-*En RETROACE los sistemas Turbografx 16 y Turbografx CD, pese a tener el mismo emulado, están divididos en 2 sistemas diferenciados. Para ello se debe añadir el código correspondiente en el es_systems.cfg de emulationstation.
 
 ***
 ![pce](https://cloud.githubusercontent.com/assets/10035308/12213634/206dcb84-b639-11e5-8111-e0dfe0890107.png)
@@ -6,6 +5,8 @@
 ***
 _This console, known as the PC Engine in Japan and as the TurboGrafx-16 Entertainment SuperSystem in the USA, is a home video game console joint-developed by Hudson Soft and NEC, released in 1987._
 ***
+
+### En RETROACE los sistemas Turbografx 16 y Turbografx CD, pese a tener el mismo emulado, están divididos en 2 sistemas diferenciados. Para ello se debe añadir el código correspondiente en el es_systems.cfg de emulationstation.
 
 | Emulator | Rom Folder | Extension | BIOS |  Controller Config |
 | :---: | :---: | :---: | :---: | :---: |
