@@ -56,7 +56,7 @@
 * [SNES](SNES)
 * [Super Famicom](Super-Famicom)
 * [TI-99](TI-99)
-* [TurboGrafx 16/CD/SuperGrafx](TurboGrafx-16-CD)
+* [TurboGrafx 16/CD/SuperGrafx](TurboGrafx-16-CD-Supergrafx)
 * [Vectrex](Vectrex)
 * [Philips Videopac](Philips-Videopac)
 * [Virtual Boy](Virtual-Boy)
