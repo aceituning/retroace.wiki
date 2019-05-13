@@ -5,6 +5,8 @@ _The MSX was a 8bit personal computer standard developed by ASCII in 1983. Micro
 
 ***
 
+### En RETROACE, MSX2 es un sistema independiente. Requiere la inclusión del sistema en el es_systems.cfg
+
 | Emulator | Rom Folder | Extension | BIOS |  Controller Config |
 | :---: | :---: | :---: | :---: | :---: |
 | [lr-bluemsx](https://github.com/libretro/blueMSX-libretro) | msx  | .rom .mx1 .mx2 .col .dsk .m3u | see below  | /opt/retropie/configs/msx/retroarch.cfg |
