@@ -246,7 +246,7 @@ En la siguiente tabla se detallan los sistemas y el número de videojuegos que c
 | ScummVM
 | style="text-align: center;" | 14
 | style="text-align: center;" | 
-| style="text-align: center;" | 
+| style="text-align: center;" | Teclado
 |-
 | Sega Genesis 32X
 | style="text-align: center;" | 32
