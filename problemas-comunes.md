@@ -18,4 +18,14 @@ audio_driver = alsathread
 # Enable rewinding
 rewind_enable = false
 ```
+## Deshabilitar Rayo protección Rendimiento
+Cuando aparece un rayo en la esquina superior derecha, la raspberry nos esta indicando que no recibe suficiente voltaje, por lo que entra en estado de "protección" disminuyendo el rendimiento. Esto provoca ralentizaciones en algunos juegos. Para deshabilitarlo, debemos hacer lo siguiente:
 
+```
+sudo nano /boot/config.txt
+```
+
+Al final del archivo editar:
+```
+avoid_warnings=1
+```
