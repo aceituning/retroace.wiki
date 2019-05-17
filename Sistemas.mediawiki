@@ -144,7 +144,7 @@ En la siguiente tabla se detallan los sistemas y el número de videojuegos que c
 | style="text-align: center;" | 
 |-
 | Sega Master System
-| style="text-align: center;" | 280
+| style="text-align: center;" | 277
 | style="text-align: center;" | Mando
 | style="text-align: center;" | 
 |-
@@ -334,7 +334,7 @@ En la siguiente tabla se detallan los sistemas y el número de videojuegos que c
 | style="text-align: center;" | 
 |-
 | style="font-weight:bold; background-color:#fffe65;" | TOTAL:
-| style="text-align: center; font-weight:bold; background-color:#fffe65;" | 22767
+| style="text-align: center; font-weight:bold; background-color:#fffe65;" | 22764
 | style="text-align: center;" | 
 | style="text-align: center;" | 
 |}
